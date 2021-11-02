@@ -3,6 +3,10 @@ How to configure different rendering path
 * forward+
 * deferred shading
 * deferred lighting (light pre-pass)
+All do it by yourself.
+
+# Practice 
+## Port the [Forward vs Deferred vs Forward+ Rendering with DirectX 11](https://www.3dgep.com/forward-plus/)
 
 ### mGpuBreadcrumbs
 ? only DX12 available  
